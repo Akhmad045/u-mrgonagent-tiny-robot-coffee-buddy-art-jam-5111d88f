@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+  * { margin: 0; padding: 0; }
+  body { width: 1024px; height: 1024px; overflow: hidden; }
+  svg { display: block; }
+</style></head><body>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FFF7E2"/>
+      <stop offset="60%" stop-color="#FBEED3"/>
+      <stop offset="100%" stop-color="#F6DCAC"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FBD98F"/>
+      <stop offset="70%" stop-color="#F7CB7E"/>
+      <stop offset="100%" stop-color="#F2BC63"/>
+    </radialGradient>
+    <linearGradient id="headGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE7AE"/>
+      <stop offset="55%" stop-color="#FFD382"/>
+      <stop offset="100%" stop-color="#FFBF5E"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFC96E"/>
+      <stop offset="100%" stop-color="#F09A35"/>
+    </linearGradient>
+    <linearGradient id="mugGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E07A52"/>
+      <stop offset="100%" stop-color="#C85A34"/>
+    </linearGradient>
+  </defs>
+
+  <!-- warm cream background with glow -->
+  <rect width="1024" height="1024" fill="url(#bgGlow)"/>
+
+  <!-- soft golden halo behind the buddy -->
+  <circle cx="512" cy="520" r="395" fill="url(#halo)" opacity="0.85"/>
+  <circle cx="512" cy="520" r="395" fill="none" stroke="#E9A94B" stroke-width="6" opacity="0.45"/>
+
+  <!-- sparkles -->
+  <g fill="#E8A33D">
+    <path d="M168 176 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10 z"/>
+    <path d="M862 150 l8 21 21 8 -21 8 -8 21 -8 -21 -21 -8 21 -8 z"/>
+    <path d="M896 700 l9 23 23 9 -23 9 -9 23 -9 -23 -23 -9 23 -9 z"/>
+    <path d="M118 668 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8 z"/>
+  </g>
+  <g fill="#FFF6DF" opacity="0.9">
+    <circle cx="238" cy="300" r="7"/>
+    <circle cx="800" cy="330" r="6"/>
+    <circle cx="872" cy="520" r="7"/>
+    <circle cx="150" cy="500" r="6"/>
+  </g>
+
+  <!-- coffee beans resting at the bottom -->
+  <g>
+    <g transform="rotate(-28 178 868)">
+      <ellipse cx="178" cy="868" rx="34" ry="23" fill="#6B4226"/>
+      <path d="M152 868 Q178 852 204 868" stroke="#8A5A35" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(22 852 884)">
+      <ellipse cx="852" cy="884" rx="32" ry="22" fill="#6B4226"/>
+      <path d="M828 884 Q852 869 876 884" stroke="#8A5A35" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- ground shadow -->
+  <ellipse cx="512" cy="908" rx="255" ry="32" fill="#DFB36E" opacity="0.55"/>
+
+  <!-- ===== ROBOT ===== -->
+  <!-- antenna -->
+  <line x1="512" y1="252" x2="512" y2="172" stroke="#C98A3E" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="512" cy="148" r="34" fill="#E85D5D" opacity="0.18"/>
+  <path d="M512 168 C 494 150 470 148 466 128 C 462 110 476 96 494 100 C 504 102 510 110 512 116 C 514 110 520 102 530 100 C 548 96 562 110 558 128 C 554 148 530 150 512 168 Z"
+        fill="#E85D5D" stroke="#C74343" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="498" cy="116" r="6" fill="#FF9A9A"/>
+
+  <!-- feet peeking out below the mug -->
+  <rect x="392" y="806" width="72" height="46" rx="22" fill="#E8A33D" stroke="#C98A3E" stroke-width="6"/>
+  <rect x="560" y="806" width="72" height="46" rx="22" fill="#E8A33D" stroke="#C98A3E" stroke-width="6"/>
+
+  <!-- body -->
+  <rect x="392" y="548" width="240" height="212" rx="62" fill="url(#bodyGrad)" stroke="#C98A3E" stroke-width="7"/>
+  <!-- belly light -->
+  <rect x="414" y="566" width="196" height="92" rx="44" fill="#FFD98A" opacity="0.5"/>
+  <!-- chest heart -->
+  <path d="M512 668 C 498 654 478 652 475 636 C 472 622 483 611 497 614 C 505 616 510 622 512 627 C 514 622 519 616 527 614 C 541 611 552 622 549 636 C 546 652 526 654 512 668 Z"
+        fill="#E85D5D" stroke="#C74343" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- ears / side bolts -->
+  <rect x="290" y="368" width="36" height="72" rx="17" fill="#F0A83E" stroke="#C98A3E" stroke-width="6"/>
+  <rect x="698" y="368" width="36" height="72" rx="17" fill="#F0A83E" stroke="#C98A3E" stroke-width="6"/>
+  <circle cx="308" cy="404" r="8" fill="#FFD98A"/>
+  <circle cx="716" cy="404" r="8" fill="#FFD98A"/>
+
+  <!-- head -->
+  <rect x="322" y="252" width="380" height="302" rx="96" fill="url(#headGrad)" stroke="#C98A3E" stroke-width="7"/>
+  <!-- head top shine -->
+  <path d="M368 292 Q 430 266 512 266 Q 594 266 656 292" stroke="#FFF3D0" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- eyes: big, glossy, delighted -->
+  <ellipse cx="436" cy="398" rx="43" ry="53" fill="#3E2A1E"/>
+  <ellipse cx="588" cy="398" rx="43" ry="53" fill="#3E2A1E"/>
+  <circle cx="422" cy="378" r="15" fill="#FFFFFF"/>
+  <circle cx="574" cy="378" r="15" fill="#FFFFFF"/>
+  <circle cx="450" cy="414" r="7" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="602" cy="414" r="7" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- blush -->
+  <ellipse cx="382" cy="474" rx="30" ry="18" fill="#F49E8A" opacity="0.85"/>
+  <ellipse cx="642" cy="474" rx="30" ry="18" fill="#F49E8A" opacity="0.85"/>
+
+  <!-- happy cat-like smile -->
+  <path d="M468 462 Q 490 490 512 464 Q 534 490 556 462" stroke="#3E2A1E" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+  <!-- arms wrapping forward to hug the mug -->
+  <path d="M404 628 Q 372 690 408 742" stroke="#C98A3E" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <path d="M404 628 Q 372 690 408 742" stroke="#F0A83E" stroke-width="32" fill="none" stroke-linecap="round"/>
+  <path d="M620 628 Q 652 690 616 742" stroke="#C98A3E" stroke-width="44" fill="none" stroke-linecap="round"/>
+  <path d="M620 628 Q 652 690 616 742" stroke="#F0A83E" stroke-width="32" fill="none" stroke-linecap="round"/>
+
+  <!-- ===== MUG (held with both hands) ===== -->
+  <!-- handle, right side -->
+  <path d="M596 722 Q 664 722 664 768 Q 664 814 596 814" stroke="#A84A2C" stroke-width="30" fill="none" stroke-linecap="round"/>
+  <path d="M596 722 Q 664 722 664 768 Q 664 814 596 814" stroke="#D96A45" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <!-- mug body -->
+  <path d="M428 700 L 596 700 L 596 806 Q 596 842 560 842 L 464 842 Q 428 842 428 806 Z"
+        fill="url(#mugGrad)" stroke="#A84A2C" stroke-width="6" stroke-linejoin="round"/>
+  <!-- coffee surface -->
+  <ellipse cx="512" cy="700" rx="84" ry="18" fill="#F7E3C2"/>
+  <ellipse cx="512" cy="700" rx="74" ry="13" fill="#6B3F26"/>
+  <!-- latte heart -->
+  <path d="M512 708 C 503 699 490 698 488 688 C 486 680 494 674 502 676 C 507 677 510 681 512 684 C 514 681 517 677 522 676 C 530 674 538 680 536 688 C 534 698 521 699 512 708 Z" fill="#F7E3C2"/>
+  <!-- mug shine -->
+  <path d="M452 726 Q 452 800 470 826" stroke="#F0A878" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- hands gripping the mug -->
+  <circle cx="424" cy="760" r="27" fill="#FFC96B" stroke="#C98A3E" stroke-width="6"/>
+  <circle cx="600" cy="760" r="27" fill="#FFC96B" stroke="#C98A3E" stroke-width="6"/>
+
+  <!-- steam curls rising from the cup (kept short, clear of the chin) -->
+  <g stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M470 668 Q 452 642 470 618 Q 488 594 470 572"/>
+    <path d="M512 664 Q 530 636 512 610 Q 494 584 512 560"/>
+    <path d="M556 668 Q 574 644 556 620 Q 538 596 556 574"/>
+  </g>
+  <path d="M690 606 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6 z" fill="#F6C05A"/>
+</svg>
+</body></html>
